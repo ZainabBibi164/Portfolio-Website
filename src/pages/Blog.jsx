@@ -46,7 +46,7 @@ function Blog({ isDarkMode, navbarHeight }) {
         className="text-center mb-12"
       >
         <h2
-          className="text-3xl sm:text-4xl md:text-5xl font-semibold text-indigo dark:text-teal mb-8 typing-effect "
+          className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-indigo dark:text-teal mb-8 typing-effect "
           aria-label="Blog Section" 
         >
           My Blog

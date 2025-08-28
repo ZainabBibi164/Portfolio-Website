@@ -65,8 +65,8 @@ function App() {
           aria-label="Portfolio Content"
           style={{
             background: isDarkMode
-              ? "linear-gradient(135deg, #689fc4ff 0%, #042925ff 100%)"
-              : "linear-gradient(135deg, #ff8d79ff 0%, #ff7070ff 100%)",
+              ? "linear-gradient(#0f172a, #002960  0%,#25789c  100%)"
+              : "linear-gradient(135deg, #ff8d79ff 0%, #25789c 100%)",
             backgroundSize: "200% 200%",
             animation: reducedMotion ? "none" : "gradientFlow 15s ease-in-out infinite",
           }}

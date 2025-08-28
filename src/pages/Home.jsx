@@ -188,7 +188,7 @@ function Home({ isDarkMode, navbarHeight, reducedMotion }) {
           className="text-center mb-12"
         >
           <h2
-            className="text-3xl sm:text-4xl md:text-5xl font-semibold text-indigo dark:text-white mb-4 typing-effect"
+            className="text-3xl sm:text-4xl md:text-5xl font-semibold text-pink-800 dark:text-white mb-4 typing-effect"
             aria-label="Skills Section"
           >
             My Tech Arsenal
@@ -272,7 +272,7 @@ function Home({ isDarkMode, navbarHeight, reducedMotion }) {
           className="text-center max-w-3xl mx-auto"
         >
           <h2
-            className="text-3xl sm:text-4xl md:text-5xl font-semibold text-indigo dark:text-teal mb-4 typing-effect"
+            className="text-3xl sm:text-4xl md:text-5xl font-semibold text-pink-800 dark:text-teal mb-4 typing-effect"
             aria-label="About Section"
           >
             About Me
@@ -287,7 +287,7 @@ function Home({ isDarkMode, navbarHeight, reducedMotion }) {
             whileHover={{ y: -2 }}
             whileFocus={{ y: -2 }}
             href="/contact"
-            className="px-4 py-2 bg-teal text-gray-900 dark:text-cream rounded-md hover:bg-teal-dark dark:hover:text-coral-light transition-colors text-sm sm:text-base border-2 border-gradient"
+            className="px-4 py-2 bg-pink-700 dark:bg-teal-dark text-gray-900 dark:text-cream rounded-md hover:bg-teal-dark dark:hover:text-coral-light transition-colors text-sm sm:text-base border-2 border-gradient"
             aria-label="Navigate to Contact Page"
           >
             <FaEnvelope className="mr-2 inline text-gray-900 dark:text-white" /> Contact Me
@@ -304,7 +304,7 @@ function Home({ isDarkMode, navbarHeight, reducedMotion }) {
           className="text-center max-w-3xl mx-auto"
         >
           <h2
-            className="text-2xl sm:text-3xl md:text-4xl font-semibold text-indigo dark:text-teal mb-4"
+            className="text-2xl sm:text-3xl md:text-4xl font-semibold text-pink-900 dark:text-teal mb-4"
             aria-label="Motivational Quote"
           >
             &quot;Innovation distinguishes between a leader and a follower.&quot; – Steve Jobs
